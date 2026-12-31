@@ -1,0 +1,33 @@
+SMART COMPUTER LAB AGENT - TEST COMMANDS
+
+Open PowerShell in the lab_agent folder.
+Run these commands in order.
+
+1. Install dependencies
+python -m pip install -r requirements.txt
+
+2. Test system information
+python -m agent.main --section system
+
+3. Test CPU
+python -m agent.main --section cpu
+
+4. Test RAM
+python -m agent.main --section memory
+
+5. Test storage
+python -m agent.main --section storage
+
+6. Test input/output devices
+python -m agent.main --section devices
+
+7. Run automated tests
+python -m unittest discover -v
+
+8. Run all modules
+python -m agent.main
+
+9. Start continuous monitoring
+python -m agent.main --watch --interval 10
+
+Press Ctrl+C to stop continuous monitoring.
